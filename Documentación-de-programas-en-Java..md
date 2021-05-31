@@ -18,7 +18,7 @@ a) Nombre de la clase, descripción general, número de versión y nombres de au
 
 b) **Documentación de cada constructor o método** (especialmente los públicos) incluyendo: nombre del constructor o método, tipo de retorno, nombres y tipos de parámetros si los hay, descripción general, descripción de parámetros (si los hay)y descripción del valor que devuelve.
 
-### Que hay que documentar
+### ¿Qué hay que documentar?
 
 |Hay que añadir explicaciones a todo lo que no es evidente.|
 :--- |   
@@ -26,11 +26,11 @@ b) **Documentación de cada constructor o método** (especialmente los públicos
 
 Y eso se traduce en algunos ejemplos como:
 
--¿De qué se encarga una clase o un paquete?
-¿Qué hace el método o constructor en caso que se utilice?
-¿Cuál es el uso esperado del método?
-¿Para qué se usa una variable?
-¿Cuál es el uso esperado de una variable?
-¿Qué algoritmo estamos usando, de dónde lo hemos sacado?
-¿Qué limitaciones tiene el algoritmo y la implementación?
-¿Qué se debería mejorar... si hubiera tiempo?
+- ¿De qué se encarga una clase o un paquete?
+- ¿Qué hace el método o constructor en caso que se utilice?
+- ¿Cuál es el uso esperado del método?
+- ¿Para qué se usa una variable?
+- ¿Cuál es el uso esperado de una variable?
+- ¿Qué algoritmo estamos usando, de dónde lo hemos sacado?
+- ¿Qué limitaciones tiene el algoritmo y la implementación?
+- ¿Qué se debería mejorar... si hubiera tiempo?
