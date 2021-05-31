@@ -1,4 +1,6 @@
 # Comentarios en Java de una sola línea
+Comienzan por un doble `slash` `"//"`, al colocar el doble `slash` en cualquier línea de código, todo lo que haya de ahí en adelante en dicha línea será tomado como comentario, ten en cuenta que el doble `slash` solo convierte en comentario al texto que pertenezca a su misma línea, las líneas de abajo de este, no se verán afectadas
+
 
 # Comentarios en Java de múltiples líneas
 Estos comentarios van cerrados entre `"/*"` y `"*/"`, es decir comienzan donde se ponga `"/*"` y terminan donde esté el `"*/"`, siendo esto una manera mucho más sencilla en vez de esta añadiendo doble slash `"//"` a cada línea. A diferencia de los comentarios de una sola línea, al poner el símbolo `"/*"` todo el código que haya tanto en la misma línea, como en las línea posteriores de este se convertirán en comentarios hasta que pongamos el `"*/"` para indicar que hemos cerrado los comentarios
