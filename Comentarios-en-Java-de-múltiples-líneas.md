@@ -1,0 +1,2 @@
+# Comentarios en Java de múltiples líneas
+Estos comentarios van cerrados entre "/*" y "*/", es decir comienzan donde se ponga "/*" y terminan donde esté el "*/", siendo esto una manera mucho más sencilla en vez de esta añadiendo doble slash "//" a cada línea. A diferencia de los comentarios de una sola línea, al poner el símbolo "/*" todo el código que haya tanto en la misma línea, como en las línea posteriores de este se convertirán en comentarios hasta que pongamos el "*/" para indicar que hemos cerrado los comentarios
