@@ -34,3 +34,15 @@ Y eso se traduce en algunos ejemplos como:
 - ¿Qué algoritmo estamos usando, de dónde lo hemos sacado?
 - ¿Qué limitaciones tiene el algoritmo y la implementación?
 - ¿Qué se debería mejorar... si hubiera tiempo?
+
+
+* Etiquetas de javadoc
+La herramienta javadoc reconoce las siguientes etiquetas:
+
+
+| Etiqueta    | Descripcion                                                                                                | Syntax                    |
+|-------------|------------------------------------------------------------------------------------------------------------|---------------------------|               
+| @author     | Agrega el autor de una clase.                                                                              | @author name-text         | 
+| {@code}     | Muestra texto en fuente de código sin interpretar el texto como marcado HTML o etiquetas javadoc anidadas. | {@code text}              |
+| {@docRoot}  | Representa la ruta relativa al directorio raíz del documento generado desde cualquier página generada.     | {@docRoot}                |
+| @deprecated | Agrega un comentario que indica que esta API ya no debe usarse.                                            | @deprecated deprecatedtext|
