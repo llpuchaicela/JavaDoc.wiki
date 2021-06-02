@@ -60,3 +60,21 @@ La herramienta javadoc reconoce las siguientes etiquetas:
 | @throws     | Las etiquetas @throws y @exception son sinónimos.                                                          |	@throws class-name description|
 | {@value}    | Cuando se usa {@value} en el comentario de documento de un campo estático, muestra el valor de esa constante. | {@value package.class#field}| 
 | @version    | Agrega un subtítulo "Versión" con el texto de la versión especificado a los documentos generados cuando se usa la opción -version. | @version version-text      |
+
+## Estos comentarios con etiquetas de documentación pueden ir al inicio de:
+
+- Una clase.
+- Un atributo.
+- Un método.
+
+### Un ejemplo de etiquetas en comentarios:
+
+| Ejemplo              |
+|--------------------- |                                                                                                                                                                                                                                      
+ /**
+ *Esta clase contiene los atributos y métodos de un empleado
+ *@author Mario Celis
+ *@version 1.0 
+ *@see Persona
+ */
+
