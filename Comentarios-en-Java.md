@@ -24,10 +24,7 @@ Estos comentarios además requieren de algunos "componentes" para indicar los co
 | ------------- |------------------------------------------------------------ | ------------------------------------------------------------------------------ |
 | En una línea  | Comienzan con los caracteres `//` y terminan con la línea    | //Recursividad |
 |               |                                                              |                |
-|En múltiples líneas | Empieza con `/*` se escriben varias líneas y terminan con los caracteres `*/`|`/*`Este es
-|                |                                                              | un|
-|                |                                                              |ciclo for */     |
-|                |                                                              |                |
+|En múltiples líneas | Empieza con `/*` se escriben varias líneas y terminan con los caracteres `*/`|`/*`Este es un ciclo for `*/`|
 |Javadoc    | Comienzan con los caracteres `/**`, y en varias líneas al inicio se agrega `*` y terminan con los caracteres "*/"|`/*`Esta línea|
 |                |                                                              |     *no          |
 |                |                                                              |     * se         |
