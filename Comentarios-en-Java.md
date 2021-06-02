@@ -20,10 +20,10 @@ Son de especial utilidad al momento de documentar no sólo el código fuente, si
 Estos comentarios además requieren de algunos "componentes" para indicar los componentes del código fuente, tales como parámetros, tipos de retorno, entre otros. Estos "componentes" se normalmente se preceden por un `@`, por ejemplo para indicar un parámetro de una función de usa `@param`, o para indicar detalles sobre el retorno se usa `@return`.
 
 
-| Tipo | Notación | Ejemplo |
-| --- | --- | --- |
-| En una línea | Comienzan con los caracteres `//` y terminan con la línea    | //Recursividad |
-|                |                                                              |                |
+| Tipo          | Notación                                                    |        Ejemplo |
+| ------------- |------------------------------------------------------------ | ------------------------------------------------------------------------------ |
+| En una línea  | Comienzan con los caracteres `//` y terminan con la línea    | //Recursividad |
+|               |                                                              |                |
 |En múltiples líneas | Empieza con `/*` se escriben varias líneas y terminan con los caracteres `*/`|`/*`Este es
 |                |                                                              | un|
 |                |                                                              |ciclo for */     |
