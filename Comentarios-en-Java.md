@@ -33,3 +33,5 @@ Estos comentarios además requieren de algunos "componentes" para indicar los co
 |                |                                                              |     * se         |
 |                |                                                              |     ejecuta*/     |
 
+# Nota Importante
+ >Los comentarios de documentación no deben colocarse en el interior de la definición de un método o constructor, ya que Java asocia los comentarios de documentación con la primera declaración después del comentario
