@@ -64,8 +64,7 @@ posiblemente desaparecerá en versiones posteriores. Se debe indicar la alternat
 - @throws. Excepción lanzada por el método. *@throws clase descripción
 
 
-` /* esto
-
+`/* esto
 *es
 *un
 comentario */`
