@@ -63,8 +63,8 @@ Y eso se traduce en algunos ejemplos como:
 
 [Comentarios en java](https://github.com/llpuchaicela/JavaDoc/wiki/Comentarios-en-Java#tipos-de-comentarios)
 
- Recordar que los comentarios javadoc son /** ... */. Se utiliza el carácter @ como anotación especial,
-- para describir las etiquetas de documentación.
+ Recordar que los comentarios javadoc son /** ... */. Se utiliza el carácter @ como anotación especial:
+- Para describir las etiquetas de documentación.
 - Los comentarios se deben colocar justo antes del elemento a documentar.
 - Se permite añadir elementos HTML a la documentación para enriquecer su presentación
 
