@@ -77,4 +77,6 @@ La herramienta javadoc reconoce las siguientes etiquetas:
  *@version 1.0 
  *@see Persona
  */
+
+
 ![Ejemplo del uso de las etiquetas](https://javadesdecero.es/basico/tipos-comentarios-ejemplos/)
