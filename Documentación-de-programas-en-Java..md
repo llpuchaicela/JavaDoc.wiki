@@ -79,4 +79,5 @@ La herramienta javadoc reconoce las siguientes etiquetas:
  */
 
 
-![Ejemplo del uso de las etiquetas](https://javadesdecero.es/basico/tipos-comentarios-ejemplos/)
+[Ejemplo del uso de las etiquetas] 
+(https://javadesdecero.es/basico/tipos-comentarios-ejemplos/)
