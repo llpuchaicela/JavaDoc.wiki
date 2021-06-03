@@ -3,7 +3,7 @@
 >La documentación en un proyecto es una parte fundamental a futuro ya que cuando se programa una clase, se debe generar la documentación lo suficientemente detallada haciendo _**uso del Javadoc**_, con el fin de que otros programadores sean capaces de usarla sólo con su interfaz. No debe existir necesidad de leer o estudiar su implementación, lo mismo que nosotros para usar una clase del API Java no leemos ni estudiamos su código fuente.
 
 
-[Ejemplo del uso de las etiquetas] 
+[Documentación en Java] 
 (https://javadesdecero.es/basico/tipos-comentarios-ejemplos/)
 
 
