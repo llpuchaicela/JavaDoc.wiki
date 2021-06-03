@@ -30,6 +30,33 @@ Estos comentarios además requieren de algunos "componentes" para indicar los co
 |                |                                                              |     * se         |
 |                |                                                              |     ejecuta*/     |
 
+
+# Etiquetas de javadoc
+
+La herramienta javadoc reconoce las siguientes etiquetas:
+
+
+| Etiqueta    | Descripcion                                                                                                | Syntax                     |
+|-------------|------------------------------------------------------------------------------------------------------------|----------------------------|               
+| @author     | Agrega el autor de una clase.                                                                              | @author name-text          | 
+| {@code}     | Muestra texto en fuente de código sin interpretar el texto como marcado HTML o etiquetas javadoc anidadas. | {@code text}               |
+| {@docRoot}  | Representa la ruta relativa al directorio raíz del documento generado desde cualquier página generada.     | {@docRoot}                 |
+| @deprecated | Agrega un comentario que indica que esta API ya no debe usarse.                                            | @deprecated deprecatedtext |
+| @exception  | Agrega un subtítulo Throws a la documentación generada, con el nombre de la clase y el texto de descripción. | @exception class-name description | 
+| {@inheritDoc} | Hereda un comentario de la clase heredable o interfaz implementable más cercana . | Inherits a comment from the immediate surperclass. |
+| {@link}     | Inserta un enlace en línea con la etiqueta de texto visible que apunta a la documentación del paquete, la clase o el nombre de miembro especificados de una clase referenciada. | {@link package.class#member label} |
+| {@linkplain} | Idéntico a {@link}, excepto que la etiqueta del vínculo se muestra en texto sin formato que en fuente de código. | {@linkplain package.class#member label} |
+| @param      | Agrega un parámetro con el nombre de parámetro especificado seguido de la descripción especificada a la sección "Parámetros". | @param parameter-name description | 
+| @return     | Agrega una sección "Devoluciones" con el texto de descripción.                                             | @return description        |
+| @see        | Agrega un encabezado "Ver también" con un enlace o entrada de texto que apunta a una referencia.           | @see reference             |
+| @serial     | Se utiliza en el comentario del documento para un campo serializable predeterminado.                       | @serial field-description | include | exclude |
+| @serialData | Documenta los datos escritos por los métodos writeObject () o writeExternal ().                            | @serialData data-description | 
+| @serialField| Documenta un componente ObjectStreamField.                                                                 | 	@serialField field-name field-type field-description |
+| @since      | Agrega un encabezado "Desde" con el texto desde especificado a la documentación generada.                  | @since release             |
+| @throws     | Las etiquetas @throws y @exception son sinónimos.                                                          |	@throws class-name description|
+| {@value}    | Cuando se usa {@value} en el comentario de documento de un campo estático, muestra el valor de esa constante. | {@value package.class#field}| 
+| @version    | Agrega un subtítulo "Versión" con el texto de la versión especificado a los documentos generados cuando se usa la opción -version. | @version version-text      |
+
 # Nota Importante
  >Los comentarios de documentación no deben colocarse en el interior de la definición de un método o constructor, ya que Java asocia los comentarios de documentación con la primera declaración después del comentario
 
