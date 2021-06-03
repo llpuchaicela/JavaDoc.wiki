@@ -59,7 +59,9 @@ Y eso se traduce en algunos ejemplos como:
  *@see Persona
  */
 
-###
+### Para la documentación en Java 
+
+[Comentarios en java](https://github.com/llpuchaicela/JavaDoc/wiki/Comentarios-en-Java#tipos-de-comentarios)
 
  Recordar que los comentarios javadoc son /** ... */. Se utiliza el carácter @ como anotación especial,
 - para describir las etiquetas de documentación.
