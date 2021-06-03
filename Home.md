@@ -6,5 +6,7 @@
 - En el caso de la asignatura, documentar los programas es absolutamente necesario para que los profesores lo entiendan.
 - En Java, la documentación se hace por medio de javadoc.
 
-[Ejemplos de algunos  cometarios en distintos lenguajes de programación]
+#### Ejemplos de comentarios en algunos lenguajes de programación.
+
+[Ejemplos]
 (https://lenguajesdeprogramacion.net/diccionario/que-es-un-comentario-en-programacion/)
