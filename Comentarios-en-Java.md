@@ -36,7 +36,7 @@ Estos comentarios además requieren de algunos "componentes" para indicar los co
 ## ANOTACIONES
 `Generales`
 - @see referencia. Realiza un enlace. Ejemplos de referencia son: #metodo(); clase#metodo();
-paquete.clase; paquete.clase#metodo(); <a href=”...”> `enlace estándar de html </a>`
+paquete.clase; paquete.clase#metodo(); <a href=”...”>
 - @since. Indica en la versión que apareció este elemento respecto a la secuencia de versiones
 aparecidas a lo largo del tiempo
 
@@ -62,3 +62,10 @@ posiblemente desaparecerá en versiones posteriores. Se debe indicar la alternat
 - @param. Definición de un parámetro, es obligatorio. *@param parámetro descripción
 - @return. documenta el dato devuelto, es obligatorio. *@return descripción
 - @throws. Excepción lanzada por el método. *@throws clase descripción
+
+
+` /* esto
+
+*es
+*un
+comentario */`
