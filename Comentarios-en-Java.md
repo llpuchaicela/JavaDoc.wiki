@@ -60,7 +60,7 @@ La herramienta javadoc reconoce las siguientes etiquetas:
 # Nota Importante
  >Los comentarios de documentación no deben colocarse en el interior de la definición de un método o constructor, ya que Java asocia los comentarios de documentación con la primera declaración después del comentario
 
-## ANOTACIONES     [Javadoc](https://github.com/llpuchaicela/JavaDoc/wiki/Documentaci%C3%B3n-de-programas-en-Java.#etiquetas-de-javadoc)
+## ANOTACIONES     [Javadoc](https://github.com/llpuchaicela/JavaDoc/wiki/Comentarios-en-Java#etiquetas-de-javadoc)
 `Generales`
 - @see referencia. Realiza un enlace. Ejemplos de referencia son: #metodo(); clase#metodo();
 paquete.clase; paquete.clase#metodo(); <a href=”...”>
