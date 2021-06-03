@@ -1,4 +1,4 @@
-# Los comentarios en Java
+# Los comentarios en Java   [HTML](https://github.com/llpuchaicela/JavaDoc/blob/master/Wiki%20HTML/Comentarios%20en%20Java.html)
 >Son una gran herramienta para documentar nuestro código y hacerlos más entendibles para terceros. El uso principal de los comentarios en cualquier lenguaje de programación es una herramienta que sirve para apoyar la documentación de los programas que desarrollamos y así facilitar su posterior comprensión. 
 
 Estas líneas de código, que no se toman en cuenta al momento de ejecutar el programa, por lo tanto no están sujetas a restricciones de sintaxis ni nada similar. 
