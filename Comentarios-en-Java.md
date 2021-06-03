@@ -36,7 +36,7 @@ Estos comentarios además requieren de algunos "componentes" para indicar los co
 ## ANOTACIONES
 `Generales`
 - @see referencia. Realiza un enlace. Ejemplos de referencia son: #metodo(); clase#metodo();
-paquete.clase; paquete.clase#metodo(); <a href=”...”> enlace estándar de html `</a>`
+paquete.clase; paquete.clase#metodo(); <a href=”...”> `enlace estándar de html </a>`
 - @since. Indica en la versión que apareció este elemento respecto a la secuencia de versiones
 aparecidas a lo largo del tiempo
 
