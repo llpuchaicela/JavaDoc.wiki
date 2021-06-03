@@ -41,7 +41,8 @@ Y eso se traduce en algunos ejemplos como:
 - ¿Qué se debería mejorar... si hubiera tiempo?
 
 
-* Etiquetas de javadoc
+# Etiquetas de javadoc
+
 La herramienta javadoc reconoce las siguientes etiquetas:
 
 
