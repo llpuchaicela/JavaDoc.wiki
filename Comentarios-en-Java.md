@@ -62,9 +62,3 @@ posiblemente desaparecerá en versiones posteriores. Se debe indicar la alternat
 - @param. Definición de un parámetro, es obligatorio. *@param parámetro descripción
 - @return. documenta el dato devuelto, es obligatorio. *@return descripción
 - @throws. Excepción lanzada por el método. *@throws clase descripción
-
-
-`/* esto
-*es
-*un
-comentario */`
