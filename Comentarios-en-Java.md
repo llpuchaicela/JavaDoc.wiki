@@ -35,30 +35,30 @@ Estos comentarios además requieren de algunos "componentes" para indicar los co
 
 ## ANOTACIONES
 `Generales`
- @see referencia. Realiza un enlace. Ejemplos de referencia son: #metodo(); clase#metodo();
+- @see referencia. Realiza un enlace. Ejemplos de referencia son: #metodo(); clase#metodo();
 paquete.clase; paquete.clase#metodo(); <a href=”...”> enlace estándar de html </a>
- @since. Indica en la versión que apareció este elemento respecto a la secuencia de versiones
+- @since. Indica en la versión que apareció este elemento respecto a la secuencia de versiones
 aparecidas a lo largo del tiempo
 
 `Paquetes`
 
- @see, @since
- @deprecated. Indica que este elemento es antiguo y que no se recomienda su uso porque
+- @see, @since
+- @deprecated. Indica que este elemento es antiguo y que no se recomienda su uso porque
 posiblemente desaparecerá en versiones posteriores. Se debe indicar la alternativa correcta
 
 `Clases e interfaces`
 
- @see, @since, @deprecated
- @version. Versión y fecha
- @author. Nombre del autor
+- @see, @since, @deprecated
+- @version. Versión y fecha
+- @author. Nombre del autor
 
 `Variables y constantes` 
 
- @see, @deprecated
+- @see, @deprecated
 
 `Métodos`
 
- @see, @since, @deprecated
- @param. Definición de un parámetro, es obligatorio. *@param parámetro descripción
- @return. documenta el dato devuelto, es obligatorio. *@return descripción
- @throws. Excepción lanzada por el método. *@throws clase descripción
+- @see, @since, @deprecated
+- @param. Definición de un parámetro, es obligatorio. *@param parámetro descripción
+- @return. documenta el dato devuelto, es obligatorio. *@return descripción
+- @throws. Excepción lanzada por el método. *@throws clase descripción
