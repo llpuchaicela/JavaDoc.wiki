@@ -85,7 +85,7 @@ La herramienta javadoc reconoce las siguientes etiquetas:
 
 ###
 
-- Recordar que los comentarios javadoc son /** ... */. Se utiliza el carácter @ como anotación especial,
+ Recordar que los comentarios javadoc son /** ... */. Se utiliza el carácter @ como anotación especial,
 - para describir las etiquetas de documentación.
 - Los comentarios se deben colocar justo antes del elemento a documentar.
 - Se permite añadir elementos HTML a la documentación para enriquecer su presentación
