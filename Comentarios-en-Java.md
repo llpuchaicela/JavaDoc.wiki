@@ -32,3 +32,33 @@ Estos comentarios además requieren de algunos "componentes" para indicar los co
 
 # Nota Importante
  >Los comentarios de documentación no deben colocarse en el interior de la definición de un método o constructor, ya que Java asocia los comentarios de documentación con la primera declaración después del comentario
+
+## ANOTACIONES
+`Generales`
+ @see referencia. Realiza un enlace. Ejemplos de referencia son: #metodo(); clase#metodo();
+paquete.clase; paquete.clase#metodo(); <a href=”...”> enlace estándar de html </a>
+ @since. Indica en la versión que apareció este elemento respecto a la secuencia de versiones
+aparecidas a lo largo del tiempo
+
+`Paquetes`
+
+ @see, @since
+ @deprecated. Indica que este elemento es antiguo y que no se recomienda su uso porque
+posiblemente desaparecerá en versiones posteriores. Se debe indicar la alternativa correcta
+
+`Clases e interfaces`
+
+ @see, @since, @deprecated
+ @version. Versión y fecha
+ @author. Nombre del autor
+
+`Variables y constantes` 
+
+ @see, @deprecated
+
+`Métodos`
+
+ @see, @since, @deprecated
+ @param. Definición de un parámetro, es obligatorio. *@param parámetro descripción
+ @return. documenta el dato devuelto, es obligatorio. *@return descripción
+ @throws. Excepción lanzada por el método. *@throws clase descripción
